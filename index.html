@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Suhani Dwivedi - Cyber Security Student & Web Developer Portfolio">
+    <meta name="keywords" content="Suhani Dwivedi, Cyber Security, Web Developer, Portfolio, HTML, CSS, JavaScript">
+    <title>Suhani Dwivedi | Portfolio</title>
+    <!-- Favicon (placeholder) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>S</text></svg>">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="#home" class="logo-text">&lt;Suhani/&gt;</a>
+        </div>
+        <nav class="nav-links">
+            <a href="#home" class="nav-item">Home</a>
+            <a href="#about" class="nav-item">About</a>
+            <a href="#education" class="nav-item">Education</a>
+            <a href="#skills" class="nav-item">Skills</a>
+            <a href="#projects" class="nav-item">Projects</a>
+            <a href="#contact" class="nav-item">Contact</a>
+        </nav>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section-spacing">
+            <div class="hero-content">
+                <p class="greeting">Hello, world!</p>
+                <h1 class="main-heading">Hi, I'm <span class="highlight">Suhani Dwivedi</span></h1>
+                <h2 class="sub-heading">Cyber Security Student | Web Developer</h2>
+                <div class="typing-container">
+                    <span>I build things with </span>
+                    <span id="typing-text" class="highlight-code"></span><span class="cursor">|</span>
+                </div>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <!-- Decorative Background Elements -->
+            <div class="bg-glow glow-1"></div>
+            <div class="bg-glow glow-2"></div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-spacing reveal">
+            <h2 class="section-title">01. <span class="highlight">About Me</span></h2>
+            <div class="about-content glass-panel">
+                <div class="about-text">
+                    <p>I am a passionate <strong>2nd year B.Tech Cyber Security student</strong> at Sri Indu College of Engineering and Technology.</p>
+                    <p>With a strong foundation in modern web development and a keen eye for application security, I bridge the gap between building highly functional web applications and understanding the mechanisms to secure them.</p>
+                    <p>My ultimate career goal is to become a highly skilled <strong>Cyber Security Engineer</strong> who builds resilient, secure digital solutions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education section-spacing reveal">
+            <h2 class="section-title">02. <span class="highlight">Education</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-date">Current</div>
+                        <h3>B.Tech – Cyber Security (2nd Year)</h3>
+                        <p class="institution">Sri Indu College of Engineering and Technology</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-date">Completed</div>
+                        <h3>Intermediate</h3>
+                        <p class="institution">Sri Chaitanya Junior College</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-spacing reveal">
+            <h2 class="section-title">03. <span class="highlight">Skills</span></h2>
+            <div class="skills-grid">
+                <!-- Skill Card -->
+                <div class="skill-card glass-panel">
+                    <i class="fa-brands fa-html5 skill-icon" style="color: #E34F26;"></i>
+                    <div class="skill-info">
+                        <h3>HTML</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-width="90%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card glass-panel">
+                    <i class="fa-brands fa-css3-alt skill-icon" style="color: #1572B6;"></i>
+                    <div class="skill-info">
+                        <h3>CSS</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-width="85%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card glass-panel">
+                    <i class="fa-brands fa-js skill-icon" style="color: #F7DF1E;"></i>
+                    <div class="skill-info">
+                        <h3>JavaScript</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-width="75%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card glass-panel">
+                    <i class="fa-solid fa-database skill-icon" style="color: #4479A1;"></i>
+                    <div class="skill-info">
+                        <h3>MySQL</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-width="80%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card glass-panel">
+                    <i class="fa-brands fa-python skill-icon" style="color: #092E20;"></i>
+                    <div class="skill-info">
+                        <h3>Django</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-width="70%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card glass-panel">
+                    <i class="fa-brands fa-react skill-icon" style="color: #61DAFB;"></i>
+                    <div class="skill-info">
+                        <h3>React</h3>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" data-width="65%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-spacing reveal">
+            <h2 class="section-title">04. <span class="highlight">Projects</span></h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-panel">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="fa-regular fa-folder project-folder-icon"></i>
+                            <div class="project-links">
+                                <a href="#" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Student Management System</h3>
+                        <p class="project-desc">A comprehensive system to manage student records, grades, and attendance seamlessly with an intuitive digital interface.</p>
+                        <ul class="project-tech-list">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>MySQL</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card glass-panel">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="fa-regular fa-folder project-folder-icon"></i>
+                            <div class="project-links">
+                                <a href="#" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Python-MySQL GUI App</h3>
+                        <p class="project-desc">A desktop graphical user interface application built using Tkinter for efficient local database management and querying.</p>
+                        <ul class="project-tech-list">
+                            <li>Python</li>
+                            <li>Tkinter</li>
+                            <li>MySQL</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card glass-panel">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="fa-regular fa-folder project-folder-icon"></i>
+                            <div class="project-links">
+                                <a href="#" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Django Blog Website</h3>
+                        <p class="project-desc">A full-stack blogging platform featuring user authentication, WYSIWYG editing, and secure backend admin control.</p>
+                        <ul class="project-tech-list">
+                            <li>Django</li>
+                            <li>Python</li>
+                            <li>HTML/CSS</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-spacing reveal">
+            <h2 class="section-title">05. <span class="highlight">Contact Me</span></h2>
+            <div class="contact-container glass-panel">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I am currently looking for summer internships and entry-level opportunities in web development and cyber security. My inbox is always open!</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="GitHub" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                        <a href="mailto:example@gmail.com" aria-label="Email" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required autocomplete="name">
+                        <span class="error-msg" id="name-error">Please enter your name</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                        <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <span class="error-msg" id="message-error">Please enter a message</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                    <div class="form-success" id="form-success">Message sent successfully!</div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Suhani Dwivedi. All Rights Reserved.</p>
+            <p class="location"><i class="fa-solid fa-location-dot"></i> India</p>
+        </div>
+        <button id="back-to-top" class="back-to-top" aria-label="Back to Top">
+            <i class="fa-solid fa-chevron-up"></i>
+        </button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
